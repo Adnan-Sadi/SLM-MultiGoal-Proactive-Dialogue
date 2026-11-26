@@ -1,5 +1,6 @@
 # SLM-MultiGoal-Proactive-Dialogue
 This repository contains the source code for the paper "Towards Adapting Small Language Models for Proactive Dialogue: An Agentic Framework for Multi-goal Conversations" that was accepted at EACL 2027 (Findings). The paper proposes a framework for adapting small language models to handle proactive multi-goal conversations. 
+
 ---
 
 ## Setup
