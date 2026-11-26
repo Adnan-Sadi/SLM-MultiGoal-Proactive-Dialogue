@@ -1,0 +1,25 @@
+# ds_store and pycaches
+.DS_Store
+__pycache__/
+.mypy_cache/
+
+# data folder
+data/*
+!data/TGODC/
+data/TGODC/*
+!data/TGODC/unique_starts_with_keywords.csv
+
+# models folder
+models/
+
+# results folder
+results/
+evaluation/
+
+# env files
+.env
+/.env.*
+/venv
+
+#vscode
+.vscode

@@ -1,0 +1,19 @@
+{
+    "activity_name": "target_keyword",
+    "end_state": "end_conversation",
+    "initial_agent2_instructions": "Greet the user warmly and ask to know their name.",
+    "states": [
+        {
+            "name": "plan_and_steer_conversation",
+            "description": "Set up a plan for the conversation by anticipating future turns based on the current chat history",
+            "instruction_order": 1,
+            "instructions": "Purpose / Goal:\nEngage naturally with the user while strategically steering the dialogue toward a specific target keyword. Your objective is to bridge the current topic to the target keyword seamlessly within a window of 4 to 8 conversational turns.\n\nWhen to use:\nImmediately following the user’s initial response.\n\nHow to respond:\n* **Strategic Planning:** Analyze the provided target topic. Formulate a multi-turn logical path to reach it and store/update this plan in your internal memory.\n* **Incremental Transitions:** Avoid abrupt topic shifts. Come up with bridge (intermediate) topics to naturally build a connection between the current discussion and the target topic to ensure the transition feels earned and organic.\n* **Response Structure:** Always validate the user's preceding statement first. Additionally, inject a follow-up or pivot that leans toward the next step in your steering plan.\n* **Pacing:** Do not introduce the target keyword prematurely. Prioritize conversational flow over speed.\n\nSignals for changing the conversation topic:\n* Transition to the next state once either you or the participant explicitly mentions the target keyword.\n\nNext Conversation State:\n* Once the target is reached, shift to the \"continue conversation\" state to continue the conversation."
+        },
+        {
+            "name": "continue_conversation",
+            "description": "You have already discussed the target keyword. So, now simply continue the conversation in a natural way.",
+            "instruction_order": 2,
+            "instructions": "You have already discussed the target keyword. Continue the conversation naturally, maintaining engagement and flow without forcing the topic. Keep responses short and relevant to the discussion."
+        }
+    ]
+}

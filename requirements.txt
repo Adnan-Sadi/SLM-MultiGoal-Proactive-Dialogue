@@ -1,0 +1,9 @@
+openai==2.29.0
+python-dotenv==1.2.2 
+tqdm==4.67.3
+numpy==2.4.3
+sentence-transformers==5.3.0
+scikit-learn==1.8.0
+nltk==3.9.4
+spacy==3.8.14
+pytextrank==3.3.0
